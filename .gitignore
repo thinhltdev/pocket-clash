@@ -1,0 +1,82 @@
+# ====================
+# Unity generated
+# ====================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# ====================
+# Asset meta data
+# ====================
+# Only if you do NOT want to track meta files (recommended to track them)
+# *.meta
+
+# ====================
+# Visual Studio / Rider / IDE
+# ====================
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userosscache
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ====================
+# JetBrains Rider
+# ====================
+.idea/
+*.sln.iml
+
+# ====================
+# macOS
+# ====================
+.DS_Store
+.DS_Store*
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Thumbs.db
+
+# ====================
+# Windows
+# ====================
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ====================
+# Node / npm (if any)
+# ====================
+node_modules/
+npm-debug.log*
+
+# ====================
+# Python (if any)
+# ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+.venv/
+
+# ====================
+# Git LFS tracked files (tracked via .gitattributes)
+# ====================
+# These are handled by LFS, not gitignore
